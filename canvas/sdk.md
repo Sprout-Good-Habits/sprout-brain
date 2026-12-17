@@ -2923,7 +2923,7 @@ upload the capture, or create a production submission.
 
 ---
 
-> **Feature-gated contract:** Host photos in an open Canvas step requires a supported host and the existing runtime-media rollout controls. This documentation does not announce deployment or production availability.
+> **Feature-gated contract (as of 2026-12-17):** The canvas runtime supports host photos in an open Canvas step, but no current Sprout kid app offers them. The only app that sent `photo.attach` was the React Native kid app, which has been deleted, and the native kid app does not send it yet. Build the canvas's own camera button as the working path and do not rely on the host offering photos. Where a host does support it, it also needs the existing runtime-media rollout controls. This documentation does not announce deployment or production availability.
 
 ## Host photos in an open Canvas step
 
