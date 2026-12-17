@@ -6,7 +6,7 @@ Engine-structure patterns proven in production (content-update seam, state
 schema, analyzable completion, resume, QA) live in
 `../../canvas/worked-patterns.md`.
 
-Last verified: 2026-07-12
+Last verified: 2026-12-17
 
 ## Tools
 
@@ -72,3 +72,10 @@ Use canvases for:
 - A canvas can motivate, orient, collect a kid claim, or run an in-canvas
   activity.
 - A canvas should not be treated as proof of offscreen work.
+
+## Feature-gated host photos
+
+Register a handler **and** declare the current step before the host can offer a
+photo from the Canvas chat sheet. See `../../canvas/sdk.md` → "Host photos in an open Canvas step"; availability depends on the supported host and rollout controls.
+
+As of 2026-12-17 the canvas runtime supports this, but no current Sprout kid app offers host photos: the React Native kid app that sent them has been deleted and the native kid app does not send them yet. Build the canvas's own camera button as the working path and do not rely on the host offering photos.

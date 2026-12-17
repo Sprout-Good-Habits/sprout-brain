@@ -2,7 +2,7 @@
 
 A canvas is a kid-facing HTML artifact.
 
-Last verified: 2026-06-18
+Last verified: 2026-12-17
 
 ## Use for
 
@@ -29,3 +29,10 @@ Last verified: 2026-06-18
 - `canvas_update`
 - `canvas_list`
 - `canvas_get`
+
+## Feature-gated host photos
+
+Register a handler **and** declare the current step before the host can offer a
+photo from the Canvas chat sheet. See `../../canvas/sdk.md` → "Host photos in an open Canvas step"; availability depends on the supported host and rollout controls.
+
+As of 2026-12-17 the canvas runtime supports this, but no current Sprout kid app offers host photos: the React Native kid app that sent them has been deleted and the native kid app does not send them yet. Build the canvas's own camera button as the working path and do not rely on the host offering photos.
